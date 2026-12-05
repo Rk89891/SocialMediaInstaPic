@@ -4,11 +4,11 @@ import { getFirestore } from "firebase/firestore";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBbn1ULJ0iESdnnYvC15L3huwlowOb_kzg",
-    authDomain: "instapic-797f0.firebaseapp.com",
+    apiKey: "your_api_key",
+    authDomain: "your_authdomain",
     projectId: "instapic-797f0",
     storageBucket: "instapic-797f0.firebasestorage.app",
-    messagingSenderId: "484210817522",
+    messagingSenderId: "messagingsenderid",
     appId: "1:484210817522:web:07606912a70e0de1add36b",
 };
 
