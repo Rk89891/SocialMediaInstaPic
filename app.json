@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "InstaPic",
+    "slug": "instapic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.instapic"
+    },
+    "android": {
+      "package": "com.yourname.instapic"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
